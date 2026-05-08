@@ -1,0 +1,8 @@
+id,employee_name,department,issue_description,category,priority,status,created,issue_type
+2c981c98,Anushka,IT,laptop is very slow,Service request,P3,Closed,2026-04-22T21:21:09.202474,laptop slow
+61ceadac,Anu,IT,Server not connecting,Incident,P1,Closed,2026-04-22T22:15:53.899941,server down
+d5ad473d,naman,Finance,Internet is slow,sevice request,P1,In Progress,2026-04-23T11:22:02.751606,server down
+4e93d3ea,John Doe,HR,Password reset needed,Service Request,P4,Closed,2026-04-23T11:28:05.886295,Password Reset
+0804a13c,Ankita,IT,server down,Incident,P1,Open,2026-04-24T11:05:39.992053,server down
+95613ba7,Anil,HR,Passward reset,Incident,P4,Closed,2026-04-24T11:21:30.822751,Passward reset
+12d57043,Tanu,Finance,Passward reset,Incident,P4,Closed,2026-04-24T11:24:54.980004,Passward reset

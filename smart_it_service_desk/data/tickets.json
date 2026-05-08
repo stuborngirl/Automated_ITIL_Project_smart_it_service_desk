@@ -1,0 +1,79 @@
+[
+    {
+        "id": "2c981c98",
+        "employee_name": "Anushka",
+        "department": "IT",
+        "issue_description": "laptop is very slow",
+        "category": "Service request",
+        "priority": "P3",
+        "status": "Closed",
+        "created": "2026-04-22T21:21:09.202474",
+        "issue_type": "laptop slow"
+    },
+    {
+        "id": "61ceadac",
+        "employee_name": "Anu",
+        "department": "IT",
+        "issue_description": "Server not connecting",
+        "category": "Incident",
+        "priority": "P1",
+        "status": "Closed",
+        "created": "2026-04-22T22:15:53.899941",
+        "issue_type": "server down"
+    },
+    {
+        "id": "d5ad473d",
+        "employee_name": "naman",
+        "department": "Finance",
+        "issue_description": "Internet is slow",
+        "category": "sevice request",
+        "priority": "P1",
+        "status": "In Progress",
+        "created": "2026-04-23T11:22:02.751606",
+        "issue_type": "server down"
+    },
+    {
+        "id": "4e93d3ea",
+        "employee_name": "John Doe",
+        "department": "HR",
+        "issue_description": "Password reset needed",
+        "category": "Service Request",
+        "priority": "P4",
+        "status": "Closed",
+        "created": "2026-04-23T11:28:05.886295",
+        "issue_type": "Password Reset"
+    },
+    {
+        "id": "0804a13c",
+        "employee_name": "Ankita",
+        "department": "IT",
+        "issue_description": "server down",
+        "category": "Incident",
+        "priority": "P1",
+        "status": "Open",
+        "created": "2026-04-24T11:05:39.992053",
+        "issue_type": "server down"
+    },
+    {
+        "id": "95613ba7",
+        "employee_name": "Anil",
+        "department": "HR",
+        "issue_description": "Passward reset",
+        "category": "Incident",
+        "priority": "P4",
+        "status": "Closed",
+        "created": "2026-04-24T11:21:30.822751",
+        "issue_type": "Passward reset"
+    },
+    {
+        "id": "12d57043",
+        "employee_name": "Tanu",
+        "department": "Finance",
+        "issue_description": "Passward reset",
+        "category": "Incident",
+        "priority": "P4",
+        "status": "Closed",
+        "created": "2026-04-24T11:24:54.980004",
+        "issue_type": "Passward reset"
+    }
+]
